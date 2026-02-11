@@ -38,7 +38,7 @@
     "ts-react-json-table": "^0.1.2"
   },
   "devDependencies": {
-    "react-scripts": "^3.4.1",
+    "react-scripts": "^5.0.1",
     "http-proxy-middleware": "0.19.1"
   },
   "scripts": {
